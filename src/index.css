@@ -1,0 +1,72 @@
+
+.roboto {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+ 
+}
+/* **************************************************start home****************************** */
+nav{
+    background-color: #2C3E50;
+}
+.drop{
+   
+    background-color: white;
+}
+.active{
+    background-color: #1ABC9C;
+    border-radius: 10px;
+}
+section{
+    background-color: #1ABC9C;
+}
+.fst-footer{
+    background-color: #2C3E50;
+}
+.scnd-footer{
+    background-color: #1A252F;
+    color: white;
+}
+/* **************************************************end home****************************** */
+.social i{
+    border: solid white 1px;
+    width: 50px;
+    height: 20px;
+    padding: 20px;
+}
+.line{
+    width: 250px;
+    border-bottom: solid white 4px;
+}
+.line i {
+    width: 50px;
+    background-color:#1ABC9C;
+    position: relative;
+    bottom: -10px;
+}
+.line-portofolio{
+    width: 250px;
+    border-bottom: solid  #2C3E50 4px;
+}
+.line-portofolio i {
+    width: 50px;
+    background-color:white;
+    position: relative;
+    bottom: -10px;
+}
+.layer{
+    width: 96.5%;
+    position: absolute;
+    top: 0;
+    transition: all 0.5s;
+    background-color: #1ABC9C;
+    opacity: 0;
+}
+.layer:hover{
+    opacity: 1;
+
+}
+.plus{
+    font-size: 100px;
+}
